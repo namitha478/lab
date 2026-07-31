@@ -1,0 +1,192 @@
+<!--A Design by W3layouts
+Author: W3layout
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+
+
+<!DOCTYPE html>
+<html>
+{% load static %}
+<head>
+<title>Flat Sign Up Form Responsive Widget Template| Home :: W3layouts</title>
+<!-- Meta tag Keywords -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="Flat Sign Up Form Responsive Widget Template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template,
+Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, SonyEricsson, Motorola web design" />
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+function hideURLbar(){ window.scrollTo(0,1); } </script>
+<!-- Meta tag Keywords -->
+<!-- css files -->
+<link href="{% static 'register/css/style2lab.css' %}" rel="stylesheet" type="text/css" media="all">
+<link href="{% static 'register/css/font-awesome.min.css' %}" rel="stylesheet" type="text/css" media="all">
+<!-- //css files -->
+<!-- online-fonts -->
+<link href='//fonts.googleapis.com/css?family=Lato:400,100,100italic,300,300italic,400italic,700,700italic,900,900italic' rel='stylesheet' type='text/css'><link href='//fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'>
+</head>
+<body>
+<a href="/" class="">&laquo; Back</a>
+<div class="main-agileits">
+	<h2 class="sub-head">Lab Sign Up</h2>
+		<div class="sub-main">
+			<form action="lab.html" method="POST" enctype="multipart/form-data">
+				{% csrf_token %}
+				<input placeholder="Name" name="n1" class="name" type="text" required="">
+				<input placeholder="Address" name="n2" class="name" type="text" required="">
+				<input placeholder="location" name="n10" class="name" type="text" required="">
+				<input placeholder="owner" name="n3" class="name" type="text" required="">
+				<input placeholder="Working Time" name="n12" class="name" type="text" required="">
+				<input placeholder="Phone Number" name="n4" class="number2" type="text" pattern="[0-9]{10}"  required="">
+				<input placeholder="Email" name="n5" class="mail" type="text" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required="">
+				<input  placeholder="Username" name="n7" class="username" type="text" required="">
+				<input  placeholder="Password"  name="n8" class="pass" type="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required="">
+				<br><br><label>License</label>
+				<input placeholder="License" name="n6" class="name" type="file" required="">
+				<br><br><label>photo</label>
+				<input placeholder="Image" name="n9" class="name" type="file" required=""><br>
+				<input type="submit" value="signup" class="btn btn-defeault btn-send"  onclick="return confirm('Are You Sure')">
+			</form>
+		</div>
+		<div class="clear"></div>
+</div>
+<!--//main-->
+<script>
+						 function myFunction() {
+								  alert("successfully registered").then(response => {
+									window.location.href = 'mainindex.html';
+								  })
+								}
+				  </script>
+<!--footer-->
+<div class="footer-w3">
+<!--	<p>&copy; 2016 Flat Sign Up Form . All rights reserved | Design by <a href="http://w3layouts.com">W3layouts</a></p>-->
+</div>
+<!--//footer-->
+
+</body>
+</html>
+
+
+
+<!--<!DOCTYPE html>-->
+<!--<html lang="zxx">-->
+<!--{% load static %}-->
+<!--<head>-->
+<!--    <title>Poly Clinic Medical Category Bootstrap Responsive website Template | Contact :: w3layouts</title>-->
+<!--    <meta name="viewport" content="width=device-width, initial-scale=1">-->
+<!--    <meta charset="utf-8" />-->
+<!--    <meta name="keywords" content="Poly Clinic Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template,-->
+<!--	SmartPhone Compatible web template, free WebDesigns for Nokia, Samsung, LG, Sony Ericsson, Motorola web design" />-->
+<!--    <script>-->
+<!--        addEventListener("load", function () {-->
+<!--            setTimeout(hideURLbar, 0);-->
+<!--        }, false);-->
+
+<!--        function hideURLbar() {-->
+<!--            window.scrollTo(0, 1);-->
+<!--        }-->
+<!--    </script>-->
+<!--    &lt;!&ndash; Custom Theme files &ndash;&gt;-->
+<!--    <link href="{% static 'index/css/bootstrap.css' %}" type="text/css" rel="stylesheet" media="all">-->
+<!--    <link href="{% static 'index/css/style.css' %}" type="text/css" rel="stylesheet" media="all">-->
+
+<!--	<link href="{% static 'register/css/style3.css' %}" rel="stylesheet" type="text/css" media="all">-->
+<!--     <link href="{% static 'register/css/font-awesome.min.css' %}" rel="stylesheet" type="text/css" media="all">-->
+
+
+<!--    &lt;!&ndash; font-awesome icons &ndash;&gt;-->
+<!--    <link href="css/fontawesome-all.min.css" rel="stylesheet">-->
+<!--    &lt;!&ndash; //Custom Theme files &ndash;&gt;-->
+<!--    &lt;!&ndash; online-fonts &ndash;&gt;-->
+<!--    <link href="//fonts.googleapis.com/css?family=Lato:100,100i,300,300i,400,400i,700,700i,900,900i" rel="stylesheet">-->
+<!--</head>-->
+
+<!--<body>-->
+<!--    &lt;!&ndash; banner &ndash;&gt;-->
+<!--    <div class="inner-banner" id="home">-->
+<!--        &lt;!&ndash; header &ndash;&gt;-->
+<!--        <header>-->
+<!--            <nav class="navbar navbar-expand-lg navbar-light bg-gradient-secondary pt-3">-->
+
+<!--                <h1>-->
+<!--                    <a class="navbar-brand text-white" href="index.html">-->
+<!--                        Medical-->
+<!--                        <span>Lab</span>-->
+<!--                    </a>-->
+<!--                </h1>-->
+<!--                <button class="navbar-toggler ml-md-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"-->
+<!--                    aria-expanded="false" aria-label="Toggle navigation">-->
+<!--                    <span class="navbar-toggler-icon"></span>-->
+<!--                </button>-->
+
+<!--                <div class="collapse navbar-collapse" id="navbarSupportedContent">-->
+<!--                    <ul class="navbar-nav ml-lg-auto text-center">-->
+<!--                        <li class="nav-item  mr-3">-->
+<!--                            <a class="nav-link text-white" href="/.">Home-->
+<!--                                <span class="sr-only">(current)</span>-->
+<!--                            </a>-->
+<!--                        </li>-->
+<!--                        <li class="nav-item  mr-3">-->
+<!--                            <a class="nav-link text-white text-capitalize" href="about.html">about</a>-->
+<!--                        </li>-->
+<!--                        <li class="nav-item  mr-3">-->
+<!--                            <a class="nav-link text-white text-capitalize" href="services.html">services</a>-->
+<!--                        </li>-->
+<!--                        <li class="nav-item dropdown mr-3">-->
+<!--                            <a class="nav-link dropdown-toggle  text-white text-capitalize" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"-->
+<!--                                aria-haspopup="true" aria-expanded="false">-->
+<!--                                Registration-->
+<!--                            </a>-->
+<!--                            <div class="dropdown-menu" aria-labelledby="navbarDropdown">-->
+<!--                                <a class="dropdown-item" href="lab.html">Lab</a>-->
+<!--                                <a class="dropdown-item" href="user.html">User</a>-->
+
+
+<!--                            </div>-->
+<!--                        </li>-->
+<!--                        <li class="nav-item active">-->
+<!--                            <a class="nav-link  text-white text-capitalize" href="contact.html">contact</a>-->
+<!--                        </li>-->
+<!--                    </ul>-->
+<!--                </div>-->
+
+<!--            </nav>-->
+<!--        </header>-->
+<!--        &lt;!&ndash; //header &ndash;&gt;-->
+<!--        &lt;!&ndash; //container &ndash;&gt;-->
+<!--    </div>-->
+<!--    &lt;!&ndash; breadcrumbs &ndash;&gt;-->
+<!--    <nav aria-label="breadcrumb">-->
+<!--        <ol class="breadcrumb">-->
+<!--            <li class="breadcrumb-item">-->
+<!--                <a href="index.html">Home</a>-->
+<!--            </li>-->
+<!--            <li class="breadcrumb-item active" aria-current="page">Lab Registration</li>-->
+<!--        </ol>-->
+<!--    </nav>-->
+<!--<div class="main-agileits">-->
+<!--	<h2 class="sub-head">Lab Sign Up</h2>-->
+<!--		<div class="sub-main">-->
+<!--			<form action="lab.html" method="POST" enctype="multipart/form-data">-->
+<!--				{% csrf_token %}-->
+<!--				<input placeholder="Name" name="n1" class="name" type="text" required="">-->
+<!--				<input placeholder="Address" name="n2" class="name" type="text" required="">-->
+<!--				<input placeholder="location" name="n10" class="name" type="text" required="">-->
+<!--				<input placeholder="owner" name="n3" class="name" type="text" required="">-->
+<!--				<input placeholder="Phone Number" name="n4" class="number2" type="text" pattern="[0-9]{10}"  required="">-->
+<!--				<input placeholder="Email" name="n5" class="mail" type="text" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required="">-->
+<!--				<input  placeholder="Username" name="n7" class="username" type="text" required="">-->
+<!--				<input  placeholder="Password" name="n8" class="pass" type="password" required="">-->
+<!--				<br><br><label>License</label>-->
+<!--				<input placeholder="License" name="n6" class="name" type="file" required="">-->
+<!--				<br><br><label>photo</label>-->
+<!--				<input placeholder="Image" name="n9" class="name" type="file" required=""><br>-->
+<!--				<input type="submit" value="signup">-->
+<!--			</form>-->
+<!--		</div>-->
+<!--		<div class="clear"></div>-->
+<!--</div>-->
+<!--</body>-->
+<!--</html>-->

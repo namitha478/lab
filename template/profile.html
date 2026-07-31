@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>USER PROFILE</title>
+    {% load static %}
+    <style>
+        /* Styles for the left side navigation */
+        aside {
+            color: #fff;
+            width: 250px;
+            padding-left: 20px;
+            height: 100vh;
+            background-image: linear-gradient(30deg , #0048bd, #44a7fd);
+            border-top-right-radius: 80px;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        aside a {
+            font-size: 12px;
+            color: #fff;
+            display: block;
+            padding: 12px;
+            padding-left: 30px;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        aside a:hover {
+            color: #3f5efb;
+            background: #fff;
+            outline: none;
+            position: relative;
+            background-color: #fff;
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+        }
+
+        aside a i {
+            margin-right: 5px;
+        }
+
+        aside a:hover::after {
+            content: "";
+            position: absolute;
+            background-color: transparent;
+            bottom: 100%;
+            right: 0;
+            height: 35px;
+            width: 35px;
+            border-bottom-right-radius: 18px;
+            box-shadow: 0 20px 0 0 #fff;
+        }
+
+        aside a:hover::before {
+            content: "";
+            position: absolute;
+            background-color: transparent;
+            top: 38px;
+            right: 0;
+            height: 35px;
+            width: 35px;
+            border-top-right-radius: 18px;
+            box-shadow: 0 -20px 0 0 #fff;
+        }
+
+        aside p {
+            margin: 0;
+            padding: 40px 0;
+        }
+
+        /* Styles for the center content */
+        .center-content {
+            margin-left: 250px; /* Adjust according to the width of the aside */
+            padding: 20px; /* Add some padding for spacing */
+        }
+
+        body {
+            font-family: 'Roboto';
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f2f2f2;
+        }
+
+        .social {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+        }
+
+        .social a {
+            display: inline-block;
+            margin-right: 10px;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .social i {
+            width: 14px;
+            height: 14px;
+            font-size: 14px;
+            color: #fff;
+            background: #0077B5;
+            padding: 10px;
+            border-radius: 50%;
+        }
+        body {
+            background-image: url("{% static 'images/bookstoreshelf0.jpg' %}");
+            background-size: cover; /* Ensure the background image covers the entire viewport */
+            background-position: center; /* Center the background image */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .profile-container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+            position: relative;
+            display: flex; /* Add flex display for layout */
+        }
+        .profile-image-container {
+            flex: 1; /* Make the image container flexible */
+            padding: 20px; /* Add padding for spacing */
+        }
+        .profile-container img.icon {
+            width: 50px;
+            height: auto;
+            margin-right: 20px; /* Add margin for spacing */
+        }
+        .profile-image {
+            max-width: 100%; /* Ensure image fits container */
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 10px; /* Rounded corners */
+        }
+        .profile-details {
+            flex: 3; /* Make the details container flexible */
+            text-align: left;
+            margin-top: 50px; /* Adjust this value for spacing */
+            padding-left: 20px; /* Add left padding for spacing */
+        }
+        h1 {
+            text-align: center;
+            font-size: 50px;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .edit-profile-button, .logout-button , .change-password-button,
+        .user-name-button{
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: white;
+            background-color: #0056b3;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .edit-profile-button:hover, .logout-button:hover , .change-password-button:hover,
+        .user-name-button:hover{
+            background-color: #004080;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Show the dropdown menu on hover */
+        .dropdown-toggle:hover .dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<aside>
+    <br><br>
+    <div class="search-bar">
+        <input type="text" placeholder="Search name">
+        <button>Search</button>
+    </div>
+    <p>USER PROFILE</p>
+    <a href="/">
+        <i class="fa fa-user-o" aria-hidden="true"></i>
+        HOME
+    </a>
+    <a href="javascript:void(0)" class="dropdown-toggle">
+        <i class="fa fa-laptop" aria-hidden="true"></i>
+        EDIT
+        <div class="dropdown-content">
+            <a href="forgot">Change Profile</a>
+            <a href="#">Another Option</a>
+            <!-- Add more options as needed -->
+        </div>
+    </a>
+    <a href="javascript:void(0)">
+        <i class="fa fa-clone" aria-hidden="true"></i>
+        Shared with me
+    </a>
+    <a href="javascript:void(0)">
+        <i class="fa fa-star-o" aria-hidden="true"></i>
+        Starred
+    </a>
+    <a href="out">
+        <i class="fa fa-trash-o" aria-hidden="true"></i>
+        LOG OUT
+    </a>
+</aside>
+
+<div class="center-content">
+    <div class="profile-container">
+        <div class="profile-image-container">
+            <!-- Uploaded image display -->
+            <img src="{% static 'images/bk_1.jpg' %}" alt="icon" height="400px" width="260px" class="profile-image" style="position:absolute;bottom:350px;top:0;left:250px">
+        </div>
+        <div class="profile-details" style="font-size:23px">
+            <br><br>
+            <center> <h1>User Profile</h1></center>
+            {% for i in user %}
+                <p><strong>Reg_id:</strong> {{ i.Reg_id }}</p>
+                <p><strong>Name_user:</strong> {{ i.Name_user }}</p>
+                <p><strong>Address:</strong> {{ i.Address }}</p>
+                <p><strong>Phno:</strong> {{ i.Phno }}</p>
+                <p><strong>Email:</strong> {{ i.Email }}</p>
+                <p><strong>Username:</strong> {{ i.username }}</p>
+            {% endfor %}
+        </div>
+    </div>
+    <center>
+        <a href="usrprof" class="edit-profile-button">Edit Profile</a>
+        <a href="usrchp" class="change-password-button">Change password</a>
+        <a href="usrnm" class="user-name-button">Change username</a>
+    </center>
+</div>
+
+</body>
+</html>

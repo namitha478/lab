@@ -1,0 +1,150 @@
+<!--A Design by W3layouts
+Author: W3layout
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE HTML>
+<html>
+{% load static %}
+<head>
+<title>Medical Appointment Form a Responsive Widget Template :: w3layouts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="Medical Appointment Form template Responsive, Login form web template,Flat Pricing tables,Flat Drop downs Sign up Web Templates, 
+ Flat Web Templates, Login sign up Responsive web template, SmartPhone Compatible web template, free web designs for Nokia, Samsung, LG, SonyEricsson, Motorola web design">
+<script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<!-- Custom Theme files -->
+<link href="{% static 'book/css/wickedpicker.css' %}" rel="stylesheet" type='text/css' media="all" />
+<link href="{% static 'book/css/style.css' %}" rel='stylesheet' type='text/css' />
+<!--fonts--> 
+<link href="//fonts.googleapis.com/css?family=Roboto:300,400,500,700" rel="stylesheet">
+<link href="//fonts.googleapis.com/css?family=Droid+Sans:400,700" rel="stylesheet">
+<!--//fonts--> 
+</head>
+<body>
+
+<!--background-->
+<a href="medlab" class="">&laquo; Back</a>
+<h1> Medical Appointment Form </h1>
+    <div class="bg-agile">
+	<div class="book-appointment">
+		<h3 style="color:red"><center>Working Time:{{r2}}</center></h3>
+<br>
+	<h2>Make an appointment</h2>
+			<form action="book" method="post" enctype="multipart/form-data">
+				{% csrf_token %}
+			<div class="left-agileits-w3layouts same">
+			<div class="gaps">
+				<p>Patient Name</p>
+					<input type="text" name="n1" placeholder="" required=""/>
+			</div>
+				<div class="gaps">
+				<p>Gender</p>
+					<select class="form-control" name="n2">
+						<option></option>
+						<option>Male</option>
+						<option>Female</option>
+					</select>
+			</div>
+			<div class="gaps">
+				<p>DOB</p>
+					<input type="date" name="n3" placeholder="" required=""/>
+				</div>
+				<div class="gaps">
+				<p>Phone Number</p>
+					<input type="text" name="n4" placeholder="" pattern="[0-9]{10}" required=""/>
+				</div>
+
+			</div>
+
+			<div class="right-agileinfo same">
+				<div class="gaps">
+				<p>Email</p>
+						<input type="email" name="n5" pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$"  placeholder="" required="" />
+				</div>
+			<div class="gaps">
+				<p>Appointment Date</p>
+						<input   name="n6" type="date" id="myDate" value="" min="" max="2030-12-31" required="">
+			</div>
+			<div class="gaps">
+				<p>Appointment Time</p>
+					<input type="time" name="n7" placeholder="Appointment time" required="" />
+			</div>
+				{% for i in r %}
+			<div class="gaps">
+					<input type="text" name="n10" value="{{r1}}" hidden="" placeholder="Username" required=""/>
+			    </div>
+				<div class="gaps">
+					<input type="text" name="n11" value="{{i.name}}" hidden="" placeholder="Lab Name" required=""/>
+			    </div>
+				{% endfor %}
+			<div class="gaps">
+				<p>Test</p>
+					<select class="form-control" name="n8">
+							 {% for i in r %}
+							<option></option>
+							<option value="{{i.test}}">{{i.test}}</option>
+							{% endfor %}
+						</select>
+
+			</div>
+				<div class="gaps">
+				<p>Prescription</p>
+						<input type="file" name="n9" placeholder="prescription">
+				</div>
+			</div>
+			<div class="clear"></div>
+						  <input type="submit" value="Make Appointment" class="btn btn-defeault btn-send"  onclick="return confirm('Are You Sure')">
+			</form>
+		</div>
+   </div>
+   <!--copyright-->
+			<div class="copy w3ls">
+		       <p>&copy; 2017. Medical Appointment Form . All Rights Reserved  | Design by <a href="http://w3layouts.com/" target="_blank">W3layouts</a> </p>
+	        </div>
+		<!--//copyright-->
+		<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script>
+		<script type="text/javascript" src="js/wickedpicker.js"></script>
+			<script type="text/javascript">
+				$('.timepicker').wickedpicker({twentyFour: false});
+			</script>
+		<!-- Calendar -->
+				<link rel="stylesheet" href="{% static 'book/css/jquery-ui.css' %}" />
+				<script src="{% static 'book/js/jquery-ui.js' %}"></script>
+				  <script>
+						  $(function() {
+							$( "#datepicker,#datepicker1,#datepicker2,#datepicker3" ).datepicker();
+						  });
+				  </script>
+<script>
+						 function myFunction() {
+								  alert("successfully booked").then(response => {
+									window.location.href = 'user.html';
+								  })
+								}
+				  </script>
+<script>
+
+  function getCurrentDate() {
+    const today = new Date();
+    const year = today.getFullYear();
+    let month = today.getMonth() + 1;
+    let day = today.getDate();
+
+
+    month = month < 10 ? '0' + month : month;
+    day = day < 10 ? '0' + day : day;
+
+    return `${year}-${month}-${day}`;
+  }
+
+
+  document.getElementById('myDate').min = getCurrentDate();
+</script>
+
+			<!-- //Calendar -->
+
+</body>
+</html>
